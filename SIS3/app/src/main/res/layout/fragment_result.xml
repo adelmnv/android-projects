@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ResultFragment"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/cosmic_background">
+
+    <TextView
+        android:id="@+id/text_result_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cosmic_connection"
+        android:textSize="24sp"
+        android:fontFamily="@font/cinzel_decorative_bold"
+        android:textColor="@color/lavender"
+        android:shadowColor="#AAFFFFFF"
+        android:shadowDx="0"
+        android:shadowDy="3"
+        android:shadowRadius="8"/>
+
+    <TextView
+        android:id="@+id/text_signs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Taurus + Taurus"
+        android:layout_marginTop="32dp"
+        android:textSize="20sp"
+        android:fontFamily="@font/cinzel_decorative_bold"
+        android:textColor="#E6E6FA"
+        android:shadowColor="#7700FFFF"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="6"/>
+
+    <TextView
+        android:id="@+id/text_percentage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="78% Match"
+        android:layout_marginTop="20dp"
+        android:textSize="28sp"
+        android:fontFamily="@font/gloock_regular"
+        android:textColor="#FFFFFF"
+        android:shadowColor="#AAFF69B4"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="10"/>
+
+    <Button
+        android:id="@+id/btn_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Try Again"
+        android:layout_marginTop="40dp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/poppins_semi_bold"
+        android:backgroundTint="@color/deep_space_blue"
+        android:paddingHorizontal="28dp"
+        android:paddingVertical="10dp"
+        android:elevation="6dp"/>
+
+</LinearLayout>

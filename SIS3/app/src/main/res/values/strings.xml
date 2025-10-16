@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SIS3</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="let_s_discover_your_cosmic_compatibility">Let’s Discover Your Cosmic Compatibility</string>
+    <string name="choose_two_zodiac_signs_to_see_how_the_stars_align">Choose two zodiac signs to see how the stars align</string>
+    <string name="check_compatibility">Check Compatibility</string>
+    <string name="cosmic_connection">Cosmic Connection</string>
+</resources>

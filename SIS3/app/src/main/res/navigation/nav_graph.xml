@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.sis3.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_homeFragment_to_resultFragment"
+            app:destination="@id/resultFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.example.sis3.ResultFragment"
+        android:label="Result">
+        <argument
+            android:name="sign1"
+            app:argType="string" />
+        <argument
+            android:name="sign2"
+            app:argType="string" />
+        <argument
+            android:name="compatibility"
+            app:argType="integer" />
+
+<!--        <action-->
+<!--            android:id="@+id/action_resultFragment_to_homeFragment"-->
+<!--            app:destination="@id/homeFragment"/>-->
+    </fragment>
+
+</navigation>

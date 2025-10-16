@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeFragment"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/cosmic_background">
+
+
+    <TextView
+        android:id="@+id/text_intro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/let_s_discover_your_cosmic_compatibility"
+        android:textAlignment="center"
+        android:textSize="32sp"
+        android:fontFamily="@font/cinzel_decorative_bold"
+        android:textColor="@color/lavender"
+        android:shadowColor="#AAFFFFFF"
+        android:shadowDx="0"
+        android:shadowDy="2"
+        android:shadowRadius="8"/>
+
+    <TextView
+        android:id="@+id/text_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/choose_two_zodiac_signs_to_see_how_the_stars_align"
+        android:textAlignment="center"
+        android:layout_marginTop="12dp"
+        android:textSize="26sp"
+        android:fontFamily="@font/cormorant_garamond_regular"
+        android:textColor="#E6E6FA"/>
+
+    <Spinner
+       android:id="@+id/spinner_sign1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:popupBackground="@color/deep_space_blue"
+        android:backgroundTint="@color/lavender" />
+
+    <Spinner
+        android:id="@+id/spinner_sign2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:popupBackground="@color/deep_space_blue"
+        android:backgroundTint="@color/lavender" />
+
+    <Button
+        android:id="@+id/btn_check"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/check_compatibility"
+        android:layout_marginTop="40dp"
+        android:textColor="@color/white"
+        android:fontFamily="@font/poppins_semi_bold"
+        android:backgroundTint="@color/deep_space_blue"
+        android:paddingHorizontal="32dp"
+        android:paddingVertical="12dp"
+        android:shadowColor="#AA00FFFF"
+        android:elevation="6dp"/>
+
+
+</LinearLayout>
