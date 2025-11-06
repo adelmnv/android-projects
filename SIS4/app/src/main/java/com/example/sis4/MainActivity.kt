@@ -3,6 +3,7 @@ package com.example.sis4
 import android.os.Bundle
 import android.view.View
 import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.DividerItemDecoration
 import androidx.recyclerview.widget.LinearLayoutManager
 
@@ -39,22 +40,19 @@ class MainActivity : AppCompatActivity() {
         binding.recyclerView.visibility = View.GONE
         binding.errorText.visibility = View.GONE
 
-        CoroutineScope(Dispatchers.IO).launch {
+        lifecycleScope.launch {
             try {
-               val movies = ApiClient.getApiService().getPopularMovies(apiKey).results
+                val movies = withContext(Dispatchers.IO) {
+                    ApiClient.getApiService().getPopularMovies(apiKey).results
+                }
 
-                withContext(Dispatchers.Main) {
-                    binding.progressBar.visibility = View.GONE
-                    binding.recyclerView.visibility = View.VISIBLE
-                    adapter.updateData(movies)
-                }
-            }
-            catch (e: Exception){
-                withContext(Dispatchers.Main) {
-                    binding.progressBar.visibility = View.GONE
-                    binding.errorText.visibility = View.VISIBLE
-                    binding.errorText.text = "Error loading movies: ${e.message}"
-                }
+                binding.progressBar.visibility = View.GONE
+                binding.recyclerView.visibility = View.VISIBLE
+                adapter.updateData(movies)
+            } catch (e: Exception) {
+                binding.progressBar.visibility = View.GONE
+                binding.errorText.visibility = View.VISIBLE
+                binding.errorText.text = "Error loading movies: ${e.message}"
             }
         }
     }
