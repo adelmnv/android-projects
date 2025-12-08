@@ -1,4 +1,4 @@
-package com.example.sis4
+package com.example.sis4.data.api
 
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
